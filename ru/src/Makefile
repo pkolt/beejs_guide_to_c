@@ -1,6 +1,6 @@
-TITLE="Руководство Beej по языку C"
+TITLE="Руководство по языку C"
 SUBTITLE=""
-AUTHOR='Brian “Beej Jorgensen” Hall'
+AUTHOR='Beej Jorgensen (Брайан Холл); Перевод: Павел Колтышев'
 VERSION_DATE="v0.11.4, Copyright © November 12, 2026"
 
 GUIDE_ID=bgc
