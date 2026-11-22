@@ -7,6 +7,7 @@ on:
     paths:
       - "ru/src/**"
       - "ru/website/**"
+      - "source/**"
       - "ru/src/Makefile"
       - ".github/workflows/pages.yml"
   workflow_dispatch:
@@ -64,6 +65,7 @@ jobs:
           cp ru/src/bgc_*.pdf _site/pdf/
           (cd ru/src && zip -qr "$GITHUB_WORKSPACE/_site/html/bgc.zip" bgc.html split)
           (cd ru/src && zip -qr "$GITHUB_WORKSPACE/_site/html/bgc-wide.zip" bgc-wide.html split-wide)
+          (cd "$GITHUB_WORKSPACE" && zip -qr "$GITHUB_WORKSPACE/_site/bgc_source.zip" source)
 
       - name: Configure Pages
         uses: actions/configure-pages@v5

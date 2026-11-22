@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="owl-title owl-desc" viewBox="50 125 500 300" width="1000" height="600">
+  <title id="owl-title">Сова программирует за компьютером</title>
+  <desc id="owl-desc">Сова с перьевыми ушками печатает код на старом компьютере.</desc>
+  <defs>
+    <style>
+      .ink { fill: none; stroke: #263b49; stroke-linecap: round; stroke-linejoin: round; }
+      .fill-paper { fill: #f7fafc; }
+      .fill-dark { fill: #263b49; }
+      .fill-mid { fill: #d8e5ed; }
+      .fill-crt { fill: #203638; }
+      .crt-text { fill: #a5e89c; font-family: monospace; font-size: 11px; }
+    </style>
+  </defs>
+
+  
+
+  
+  <line x1="50" y1="410" x2="550" y2="410" class="ink" stroke-width="3" />
+
+  
+  <g id="owl">
+    
+    <path d="M 165 210 C 120 245, 115 340, 155 390 L 235 390 C 260 345, 255 250, 225 210 Z" class="fill-paper ink" stroke-width="3" />
+    
+    <path d="M 155 230 C 122 265, 122 335, 158 375 C 175 350, 182 280, 175 235 Z" class="fill-mid ink" stroke-width="2.5" />
+    
+    <path d="M 135 270 Q 150 278 168 270 M 132 295 Q 150 305 170 295 M 135 320 Q 152 330 168 320 M 142 345 Q 155 352 165 345" class="ink" stroke-width="1.5" />
+    
+    
+    <path d="M 185 245 Q 195 253 205 245 M 212 248 Q 222 256 232 248" class="ink" stroke-width="1.5" />
+    <path d="M 182 270 Q 192 278 202 270 M 210 272 Q 220 280 230 272" class="ink" stroke-width="1.5" />
+    <path d="M 185 295 Q 195 303 205 295 M 212 298 Q 222 306 232 298" class="ink" stroke-width="1.5" />
+    <path d="M 182 320 Q 192 328 202 320 M 208 322 Q 218 330 228 322" class="ink" stroke-width="1.5" />
+    <path d="M 185 345 Q 195 353 205 345 M 210 348 Q 220 356 228 348" class="ink" stroke-width="1.5" />
+
+    
+    <path d="M 155 390 L 140 410 L 175 410 L 170 390" class="fill-mid ink" stroke-width="2" />
+
+    
+    <path d="M 152 165 L 142 135 L 172 152 Q 195 145 218 152 L 245 135 L 236 165 C 248 185, 242 212, 222 220 Q 195 228 168 220 C 148 212, 142 185, 152 165 Z" class="fill-paper ink" stroke-width="3" />
+    
+    
+    <circle cx="176" cy="182" r="22" class="fill-mid ink" stroke-width="1.8" />
+    <circle cx="218" cy="182" r="22" class="fill-mid ink" stroke-width="1.8" />
+    
+    
+    <circle cx="178" cy="182" r="11" class="fill-paper ink" stroke-width="2" />
+    <circle cx="182" cy="182" r="5.5" class="fill-dark" />
+    <circle cx="184" cy="180" r="1.8" fill="#ffffff" />
+
+    <circle cx="220" cy="182" r="11" class="fill-paper ink" stroke-width="2" />
+    <circle cx="224" cy="182" r="5.5" class="fill-dark" />
+    <circle cx="226" cy="180" r="1.8" fill="#ffffff" />
+
+    
+    <polygon points="194,188 204,188 199,204" class="fill-dark ink" stroke-width="1.5" />
+
+    
+    <path d="M 185 390 L 180 410 M 192 390 L 190 410 M 199 390 L 200 410" class="ink" stroke-width="2.5" />
+    <path d="M 225 365 Q 255 375 278 392" class="ink" stroke-width="3" />
+    <path d="M 278 392 L 288 390 M 278 392 L 287 396 M 278 392 L 283 400" class="ink" stroke-width="2" />
+  </g>
+
+  
+  <g id="computer">
+    
+    <rect x="330" y="345" width="180" height="42" rx="3" class="fill-paper ink" stroke-width="2.5" />
+    
+    <rect x="415" y="357" width="75" height="12" class="fill-mid ink" stroke-width="1.5" />
+    <line x1="425" y1="363" x2="480" y2="363" class="ink" stroke-width="2" />
+    <rect x="448" y="359" width="8" height="8" class="fill-dark" />
+    <rect x="345" y="358" width="12" height="10" class="fill-mid ink" stroke-width="1.5" />
+    <circle cx="370" cy="363" r="2.5" class="fill-dark" />
+
+    
+    <path d="M 375 345 L 385 332 L 455 332 L 465 345 Z" class="fill-mid ink" stroke-width="2" />
+
+    
+    <rect x="340" y="205" width="160" height="127" rx="10" class="fill-paper ink" stroke-width="3" />
+    
+    <rect x="352" y="217" width="136" height="98" rx="6" class="fill-crt ink" stroke-width="2" />
+    
+    
+    <text x="360" y="236" class="crt-text">#include &lt;stdio.h&gt;</text>
+    <text x="360" y="254" class="crt-text">int main(void) {</text>
+    <text x="368" y="270" class="crt-text">printf("Hoot!\n");</text>
+    <text x="368" y="286" class="crt-text">return 0;</text>
+    <text x="360" y="302" class="crt-text">}</text>
+
+    
+    <circle cx="476" cy="323" r="2.5" fill="#4af626" stroke="#1a1815" stroke-width="1" />
+    <line x1="355" y1="323" x2="385" y2="323" class="ink" stroke-width="1.5" />
+
+    
+    <polygon points="265,410 395,410 385,392 275,392" class="fill-mid ink" stroke-width="2" />
+    <line x1="278" y1="397" x2="382" y2="397" class="ink" stroke-width="1.5" stroke-dasharray="5 3" />
+    <line x1="273" y1="403" x2="387" y2="403" class="ink" stroke-width="1.5" stroke-dasharray="6 3" />
+    
+    <path d="M 390 400 C 415 400, 410 387, 425 387" class="ink" stroke-width="1.5" />
+  </g>
+
+  
+  <g id="coffee">
+    <rect x="85" y="378" width="26" height="32" rx="2" class="fill-paper ink" stroke-width="2" />
+    <path d="M 85 384 C 75 384, 75 402, 85 402" class="ink" stroke-width="2" />
+    
+    <path d="M 93 372 Q 89 364 94 356 M 103 372 Q 107 364 102 356" class="ink" stroke-width="1.3" />
+  </g>
+</svg>
